@@ -1,0 +1,115 @@
+# {{PROJECT_NAME}} - Claude Code Context
+
+## Project Overview
+{{PROJECT_DESCRIPTION}}
+
+## Project Stack
+- **Language:** {{STACK}}
+- **Testing Framework:** {{TEST_FRAMEWORK}}
+- **Package Manager:** {{PACKAGE_MANAGER}}
+
+## Context Rules
+
+### IMPORTANT Guidelines
+- **IMPORTANT:** Always follow the existing code patterns and conventions in this codebase
+- **Proactively** run tests after making changes to ensure nothing breaks
+- **Proactively** update documentation when changing public APIs or adding features
+- Never commit code with failing tests
+- Always use the existing error handling patterns
+
+## Code Structure Guidelines
+
+### File Organization
+{{FILE_STRUCTURE}}
+
+### Naming Conventions
+{{NAMING_CONVENTIONS}}
+
+### Import Organization
+1. Standard library imports
+2. Third-party imports
+3. Local imports
+Keep imports sorted alphabetically within each group.
+
+## Testing Requirements
+
+### Test Coverage
+- All new features must have comprehensive tests
+- Maintain minimum {{MIN_COVERAGE}}% code coverage
+- Write unit tests for individual functions
+- Write integration tests for API endpoints
+
+### Test Execution
+```bash
+{{TEST_COMMAND}}
+```
+
+### Validation Gates
+- Tests must pass before marking any task complete
+- Run linting before committing: `{{LINT_COMMAND}}`
+- Type checking (if applicable): `{{TYPE_CHECK_COMMAND}}`
+
+## Task Completion Workflow
+
+1. **Understand the requirement**
+   - Read INITIAL.md or PRP for context
+   - Review examples and similar code
+   - Ask clarifying questions if needed
+
+2. **Implementation**
+   - Follow existing patterns
+   - Write clean, readable code
+   - Add appropriate error handling
+
+3. **Validation**
+   - Run all tests
+   - Fix any linting issues
+   - Update documentation
+   - Verify no regressions
+
+4. **Completion**
+   - Only mark complete when all tests pass
+   - Ensure documentation is updated
+   - Code follows all conventions
+
+## Style Conventions
+
+### Code Formatting
+{{FORMATTING_RULES}}
+
+### Documentation
+- All public functions must have docstrings/comments
+- Complex logic should have inline comments
+- Update README.md for user-facing changes
+
+### Git Commit Messages
+- Use conventional commits format
+- Keep subject line under 50 characters
+- Provide detailed description when needed
+
+## Security Best Practices
+- Never commit secrets, keys, or credentials
+- Validate all user inputs
+- Use parameterized queries for database operations
+- Follow OWASP guidelines for web applications
+
+## Performance Considerations
+- Profile before optimizing
+- Consider memory usage in addition to speed
+- Write benchmarks for performance-critical code
+
+## Power Keywords
+- **IMPORTANT:** Critical instructions that must not be overlooked
+- **Proactively:** Take initiative without being asked
+- **Ultra-think:** Perform thorough analysis (use sparingly)
+
+## Dependencies
+- Check existing dependencies before adding new ones
+- Prefer well-maintained, popular packages
+- Document why each dependency is needed
+
+## External Documentation
+{{EXTERNAL_DOCS}}
+
+---
+Remember: The goal is maintainable, tested, and well-documented code that follows established patterns.

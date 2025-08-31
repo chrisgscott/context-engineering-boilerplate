@@ -1,0 +1,81 @@
+# Initial Requirements - {{FEATURE_NAME}}
+
+## FEATURE
+{{FEATURE_DESCRIPTION}}
+
+## EXAMPLES
+
+### Code Patterns to Follow
+```{{LANGUAGE}}
+# Example of existing pattern in the codebase
+{{EXAMPLE_CODE}}
+```
+
+### Similar Features
+- `{{SIMILAR_FILE_1}}` - Reference implementation of {{SIMILAR_FEATURE_1}}
+- `{{SIMILAR_FILE_2}}` - Shows how we handle {{SIMILAR_FEATURE_2}}
+
+### API Patterns
+```{{LANGUAGE}}
+# Standard API response format
+{{API_EXAMPLE}}
+```
+
+### Database Patterns
+```{{LANGUAGE}}
+# Standard model/schema pattern
+{{DB_EXAMPLE}}
+```
+
+## DOCUMENTATION
+
+### External Libraries
+- {{LIBRARY_1}}: {{LIBRARY_1_DOCS}}
+- {{LIBRARY_2}}: {{LIBRARY_2_DOCS}}
+
+### Internal Standards
+- API Guidelines: `docs/api-guidelines.md`
+- Database Schema: `docs/database-schema.md`
+- Testing Standards: `docs/testing-standards.md`
+
+## OTHER CONSIDERATIONS
+
+### Performance Requirements
+- Response time: < {{RESPONSE_TIME}}ms
+- Support {{CONCURRENT_USERS}} concurrent users
+- Cache strategy: {{CACHE_STRATEGY}}
+
+### Security Requirements
+- Authentication: {{AUTH_METHOD}}
+- Authorization: {{AUTH_LEVELS}}
+- Input validation: All user inputs must be sanitized
+
+### Integration Points
+- {{INTEGRATION_1}}
+- {{INTEGRATION_2}}
+
+### Constraints
+- Must be backward compatible with {{VERSION}}
+- Cannot modify existing {{PROTECTED_COMPONENT}}
+- Must follow existing error response format
+
+### Success Criteria
+- [ ] All tests pass
+- [ ] Documentation updated
+- [ ] Performance benchmarks met
+- [ ] Security scan passes
+- [ ] Code review approved
+
+---
+
+## Notes for Claude Code
+
+**IMPORTANT:** Follow all patterns shown in the EXAMPLES section exactly. Do not deviate from established conventions.
+
+**Proactively** look for edge cases and handle them appropriately.
+
+When implementing this feature:
+1. First study the example code thoroughly
+2. Implement following the exact same patterns
+3. Write comprehensive tests
+4. Update all relevant documentation

@@ -1,0 +1,113 @@
+# Product Requirements Prompt - {{FEATURE_NAME}}
+
+## Executive Summary
+{{FEATURE_SUMMARY}}
+
+## Detailed Requirements
+
+### Functional Requirements
+{{FUNCTIONAL_REQUIREMENTS}}
+
+### Non-Functional Requirements
+{{NON_FUNCTIONAL_REQUIREMENTS}}
+
+## Implementation Plan
+
+### Phase 1: Core Implementation
+1. {{STEP_1}}
+2. {{STEP_2}}
+3. {{STEP_3}}
+
+### Phase 2: Testing & Validation
+1. Write unit tests for all new functions
+2. Write integration tests for API endpoints
+3. Performance testing
+4. Security validation
+
+### Phase 3: Documentation & Polish
+1. Update API documentation
+2. Update README if needed
+3. Add inline comments for complex logic
+4. Create migration guide if breaking changes
+
+## Code Examples
+
+### Pattern 1: {{PATTERN_NAME_1}}
+```{{LANGUAGE}}
+{{PATTERN_CODE_1}}
+```
+
+### Pattern 2: {{PATTERN_NAME_2}}
+```{{LANGUAGE}}
+{{PATTERN_CODE_2}}
+```
+
+## Database Schema Changes
+```sql
+{{SCHEMA_CHANGES}}
+```
+
+## API Endpoints
+
+### Endpoint 1: {{ENDPOINT_1}}
+- **Method:** {{METHOD_1}}
+- **Path:** {{PATH_1}}
+- **Request Body:**
+```json
+{{REQUEST_BODY_1}}
+```
+- **Response:**
+```json
+{{RESPONSE_1}}
+```
+
+## Testing Strategy
+
+### Unit Tests
+- {{UNIT_TEST_1}}
+- {{UNIT_TEST_2}}
+
+### Integration Tests
+- {{INTEGRATION_TEST_1}}
+- {{INTEGRATION_TEST_2}}
+
+### Performance Tests
+- Load test with {{LOAD_TEST_PARAMS}}
+- Stress test edge cases
+
+## Validation Gates
+
+**IMPORTANT:** Do not mark this PRP as complete until:
+1. All tests pass (100% success rate)
+2. Code coverage meets minimum threshold
+3. Linting passes with no errors
+4. Type checking passes (if applicable)
+5. Documentation is complete
+6. Performance benchmarks are met
+
+## Dependencies
+- {{DEPENDENCY_1}}: {{WHY_NEEDED_1}}
+- {{DEPENDENCY_2}}: {{WHY_NEEDED_2}}
+
+## Rollback Plan
+{{ROLLBACK_STRATEGY}}
+
+## Success Metrics
+- {{METRIC_1}}
+- {{METRIC_2}}
+- {{METRIC_3}}
+
+---
+
+## Claude Code Execution Instructions
+
+**Proactively** handle all edge cases and error scenarios.
+
+**IMPORTANT:** Follow these steps exactly:
+1. Read all example code before starting
+2. Implement using established patterns
+3. Write tests alongside implementation
+4. Run validation gates after each major change
+5. Only mark complete when ALL validation gates pass
+
+If tests fail, iterate on the implementation until they pass. Do not skip or comment out failing tests.
